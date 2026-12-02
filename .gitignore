@@ -1,0 +1,42 @@
+# macOS / Windows / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv-win/
+.graphics-venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Standalone Build Artifacts & Large Videos (publish via GitHub Releases)
+*.app/
+*.zip
+*.dmg
+*.spec
+*.mp4
+*.mov
+
+# Offline Raw Art Source (local backup only; runtime reads zhuying/assets/)
+素材/
+
+# Temporary logs & local captures
+*.log
+/tmp/
+zhuying/data/blender_specs/
+
+# Local-only launchers, dev scripts & process docs (excluded from Git delivery)
+tools/
+docs/CODEX_BLENDER_3D_PLAN.md
+screenshots/05_vfx_wave_slash.jpg
+开始竹影寒江录.command
+开始竹影寒江录.bat

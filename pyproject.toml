@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zhuying-hanjiang"
+version = "1.0.0"
+description = "竹影寒江录 (Zhuying Hanjiang) — An HD-2D Wuxia Tactical RPG built from scratch with Python, pygame-ce, and native OpenGL 4.1 Core."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+    { name = "Asahi230035" },
+]
+dependencies = [
+    "pygame-ce>=2.5.6",
+    "PyOpenGL>=3.1.7",
+    "numpy>=1.26,<3",
+    "Pillow>=10,<14",
+]
+
+[project.optional-dependencies]
+accel = ["PyOpenGL-accelerate>=3.1.7"]
+
+[project.scripts]
+zhuying = "zhuying.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["zhuying*"]
