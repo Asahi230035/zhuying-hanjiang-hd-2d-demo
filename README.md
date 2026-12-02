@@ -5,7 +5,7 @@
 [![OpenGL](https://img.shields.io/badge/OpenGL-4.1%20Core%20(Native)-5586A4?logo=opengl&logoColor=white)](https://www.khronos.org/opengl/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-D4AF37.svg)](LICENSE)
 
-> 一款基于 **Python + pygame-ce + 原生 OpenGL 4.1 Core (PyOpenGL + GLSL 410)** 从零构建的 **HD-2D 武侠战棋 RPG**。  
+> 一款基于 **Python + pygame-ce + 原生 OpenGL 4.1 Core (PyOpenGL + GLSL 410)** 从零构建的 **HD-2D 武侠战棋 RPG DEMO**。  
 > *An HD-2D Wuxia Tactical RPG built from scratch with Python, pygame-ce, and native OpenGL 4.1 Core — featuring deferred/forward hybrid rendering, 4-bounce voxel GI, 6-slot point shadows, glTF 2.0 3D landmarks, volumetric relief characters, and HDR ink-and-sword-qi VFX.*
 
 少年剑客萧砚携师父遗信行至栖霞寺，循着二十年前断桥救童的旧事，历经**听竹栖霞**（开阔翡翠湖面、栖霞寺与雨院铜钟）、**芦汀旧渡**（宽阔江湾渡口、樱庭与夜市灯火）、**五柳客舍·堂内**（暖烛木构客舍与旧渡官案）与**雁回残月**（深谷悬桥、侧谷哨棚与月夜寒潭古剑台），在烟雨渡口、暖烛客舍与孤峰剑台之间，追寻当年的摆渡人与背刀人。
@@ -28,7 +28,7 @@
 
 ### 1. 原生 OpenGL 4.1 Core HD-2D 渲染引擎（无第三方高层框架）
 - **极薄原生 PyOpenGL 4.1 后端（`zhuying/engine/gl_native.py`）**：直接封装 VAO/VBO/EBO、FBO、2D/Array/3D 纹理与 20 组 GLSL 410 Core 着色器程序，支持标量 Uniform 缓存、显存生命周期显式释放与 `--gl-debug` 完整调试模式。
-- **严格复刻《逸剑风云决》高对比明暗与全局光照**：
+- **画面参考《逸剑风云决》与《八方旅人》高对比明暗与全局光照**：
   - **按图自适应 3D 体素间接光（4 轮表面朝向反弹）**、方向光 PCSS 软阴影 + **6 槽局部点光 6 面体深度阴影**（`1536 × 1536` 静态深度缓存复用）；
   - 半分辨率噪声旋转双边滤波 SSAO、体积光束、平面水面反射、浅滩焦散与动态涟漪；
   - 分层圆盘 Bokeh 移轴景深、5 级 Dual Kawase Bloom、分场景日夜/室内 `16³` 3D LUT 调色与 ACES + 电影感 S 曲线 Tone Mapping（白日明暗比 `9.5–9.7×`，夜市 `26.4×`，月夜寒潭 `23.7×`，室内暖烛 `36.6×`）。
